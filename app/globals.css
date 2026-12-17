@@ -1051,6 +1051,21 @@
   box-shadow: 0 4px 16px rgba(0,0,0,0.08);
   margin: 1rem 0;
 }
+.blog-content img[data-align="left"] {
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
+.blog-content img[data-align="center"] {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+.blog-content img[data-align="right"] {
+  display: block;
+  margin-left: auto;
+  margin-right: 0;
+}
 
 /* Horizontal rule */
 .blog-content hr {
